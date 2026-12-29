@@ -74,4 +74,10 @@ python3 spacex-ppt-skill/scripts/render_deck.py docs/demo/deck.html --out out
 
 ---
 
-独立项目，与 SpaceX 没有从属或授权关系。使用下载的照片时，请保留随附的 `CREDITS.txt`。本仓库尚未选择许可证。
+独立项目，与 SpaceX 没有从属或授权关系。使用下载的照片时，请保留随附的 `CREDITS.txt`。
+
+## 许可证
+
+采用 [PolyForm Noncommercial 1.0.0](LICENSE) 许可：可用于个人、研究和教育等非商业用途，**禁止商用**。
+
+自带的 Archivo 和 Saira 字体沿用各自的 [SIL Open Font License](spacex-ppt-skill/assets/fonts/)。照片遵循其来源的条款，不在本许可证范围内。

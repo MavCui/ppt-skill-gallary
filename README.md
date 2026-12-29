@@ -74,4 +74,10 @@ Chinese text uses a light font from your system, so check the result on the comp
 
 ---
 
-An independent project, not affiliated with or endorsed by SpaceX. Keep the `CREDITS.txt` that comes with downloaded photos. No license has been chosen for this repository yet.
+An independent project, not affiliated with or endorsed by SpaceX. Keep the `CREDITS.txt` that comes with downloaded photos.
+
+## License
+
+Source-available under [PolyForm Noncommercial 1.0.0](LICENSE). Personal, research and educational use is allowed; **commercial use is not**.
+
+The bundled fonts, Archivo and Saira, keep their own [SIL Open Font License](spacex-ppt-skill/assets/fonts/). Photos stay under the terms of their source and are not covered by this license.
