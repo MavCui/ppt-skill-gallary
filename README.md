@@ -16,7 +16,7 @@ decks. Each skill lives in its own installable subdirectory.
 Ask Codex to install a skill subdirectory from this repository, for example:
 
 ```text
-Install the spacex-ppt-skill subdirectory from https://github.com/ZhanlinCui/ppt-skill-gallary into my local Codex skills folder, then confirm SKILL.md is discoverable.
+Install the spacex-ppt-skill subdirectory from https://github.com/MavCui/ppt-skill-gallary into my local Codex skills folder, then confirm SKILL.md is discoverable.
 ```
 
 For manual installation, copy the skill folder into your local skills directory:
