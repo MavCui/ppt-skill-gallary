@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/images/readme-cover.webp" alt="PPT Skill Gallery: a slide projector throwing light" width="100%">
+</p>
+
 # PPT Skill Gallery
 
 A curated collection of high-quality Codex skills for building presentation
